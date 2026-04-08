@@ -3,7 +3,6 @@
 b-cdn.net
 //big-sushi-rise.ru
 //quantum-phantom-moon.ru
-shikimori.one
 
 // torrserver
 lampa.mx
@@ -17,6 +16,7 @@ imagetmdb.com
 cub.red
 
 // github
+// https://github.com/v2fly/domain-list-community/blob/master/data/github
 atom.io
 dependabot.com
 gh.io
@@ -30,7 +30,6 @@ github.dev
 github.io
 githubapp.com
 githubassets.com
-githubcopilot.com
 githubhackathon.com
 githubnext.com
 githubpreview.dev
@@ -38,12 +37,16 @@ githubstatus.com
 githubuniverse.com
 githubusercontent.com
 myoctocat.com
+octocaptcha.com
 opensource.guide
 repo.new
 thegithubshop.com
 
-// other
-ipcheck.win
-podkop.net
+// openwrt
+// https://github.com/v2fly/domain-list-community/blob/master/data/openwrt
 openwrt.org
+lede-project.org
+
+// other
+podkop.net
 l1l-frp.com
