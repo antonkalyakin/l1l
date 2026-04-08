@@ -1,0 +1,48 @@
+// anime
+//smotret-anime.org
+b-cdn.net
+//big-sushi-rise.ru
+//quantum-phantom-moon.ru
+shikimori.one
+
+// torrserver
+lampa.mx
+yourok.ru
+torrs.ru
+jacred.xyz
+jacred.pro
+tmdb.org
+themoviedb.org
+imagetmdb.com
+cub.red
+
+// github
+atom.io
+dependabot.com
+gh.io
+ghcr.io
+git.io
+github.ai
+github.blog
+github.com
+github.community
+github.dev
+github.io
+githubapp.com
+githubassets.com
+githubcopilot.com
+githubhackathon.com
+githubnext.com
+githubpreview.dev
+githubstatus.com
+githubuniverse.com
+githubusercontent.com
+myoctocat.com
+opensource.guide
+repo.new
+thegithubshop.com
+
+// other
+podkop.net
+openwrt.org
+l1l-frp.com
