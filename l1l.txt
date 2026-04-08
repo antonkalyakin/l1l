@@ -43,6 +43,7 @@ repo.new
 thegithubshop.com
 
 // other
+ipcheck.win
 podkop.net
 openwrt.org
 l1l-frp.com
