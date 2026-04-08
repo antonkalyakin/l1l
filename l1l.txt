@@ -50,3 +50,11 @@ lede-project.org
 // other
 podkop.net
 l1l-frp.com
+
+// nemish
+backloggd
+// https://github.com/v2fly/domain-list-community/blob/master/data/mailcom
+mail.com
+ui-portal.de
+uicdn.com
+uimserv.net
